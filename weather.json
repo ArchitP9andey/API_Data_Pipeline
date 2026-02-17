@@ -1,0 +1,61 @@
+{
+  "location": {
+    "name": "London",
+    "region": "City of London, Greater London",
+    "country": "United Kingdom",
+    "lat": 51.5171,
+    "lon": -0.1062,
+    "tz_id": "Europe/London",
+    "localtime_epoch": 1770795896,
+    "localtime": "2026-02-11 07:44"
+  },
+  "current": {
+    "last_updated_epoch": 1770795000,
+    "last_updated": "2026-02-11 07:30",
+    "temp_c": 10.4,
+    "temp_f": 50.7,
+    "is_day": 1,
+    "condition": {
+      "text": "Partly cloudy",
+      "icon": "//cdn.weatherapi.com/weather/64x64/day/116.png",
+      "code": 1003
+    },
+    "wind_mph": 8.3,
+    "wind_kph": 13.3,
+    "wind_degree": 235,
+    "wind_dir": "SW",
+    "pressure_mb": 982.0,
+    "pressure_in": 29.0,
+    "precip_mm": 0.81,
+    "precip_in": 0.03,
+    "humidity": 100,
+    "cloud": 25,
+    "feelslike_c": 8.6,
+    "feelslike_f": 47.5,
+    "windchill_c": 6.8,
+    "windchill_f": 44.2,
+    "heatindex_c": 8.9,
+    "heatindex_f": 48.0,
+    "dewpoint_c": 7.9,
+    "dewpoint_f": 46.2,
+    "vis_km": 10.0,
+    "vis_miles": 6.0,
+    "uv": 0.0,
+    "gust_mph": 12.7,
+    "gust_kph": 20.4,
+    "air_quality": {
+      "co": 149.85,
+      "no2": 26.75,
+      "o3": 40.0,
+      "so2": 2.75,
+      "pm2_5": 5.25,
+      "pm10": 8.35,
+      "us-epa-index": 1,
+      "gb-defra-index": 1
+    },
+    "short_rad": 0.0,
+    "diff_rad": 0.0,
+    "dni": 0.0,
+    "gti": 0.0
+  }
+}
